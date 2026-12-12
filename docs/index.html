@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>圆明园 · 重生｜远瀛观与大水法</title>
+<meta name="description" content="在三维世界重建圆明园远瀛观与大水法，拖动时间轴、自由漫游，见证水法再鸣。"><meta property="og:title" content="圆明园 · 重生"><meta property="og:description" content="拖动时间，让圆明园从遗址中重生。"><meta property="og:image" content="https://degeninbtc.github.io/yuanmingyuan-reborn/preview.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="icon.svg"><style>.variant{pointer-events:auto;text-decoration:none;border:1px solid #fff6da63;border-radius:24px;padding:9px 13px;font:12px system-ui;background:#101c254a;color:#fff6df;white-space:nowrap}@media(max-width:650px){header nav{flex-wrap:wrap;gap:6px}.variant{padding:8px 10px}header{padding-top:15px}aside{top:170px!important}}
+*{box-sizing:border-box}body{margin:0;background:#17242a;color:#fff6df;font:14px system-ui}[hidden]{display:none!important}canvas{display:block;touch-action:none}
+header,footer{position:fixed;left:0;right:0;display:flex;align-items:center;padding:26px 4vw;gap:16px;pointer-events:none;text-shadow:0 1px 5px #0008}
+header{top:0;background:linear-gradient(#0d20258c,transparent);padding-bottom:70px}
+footer{bottom:0;flex-direction:column;align-items:stretch;background:linear-gradient(transparent,#0a171deb);padding-top:85px;gap:10px}
+b{background:#a63f29;font:17px/19px serif;padding:4px;border:1px solid #ffefc1;outline:2px solid #a63f29;border-radius:3px}
+h1{font:500 30px 'Songti SC',serif;letter-spacing:5px;margin:0}small{font:10px system-ui;letter-spacing:3px}nav{display:flex;gap:9px;align-items:center}header nav{margin-left:auto}
+button,input,dialog{pointer-events:auto}button{font:inherit;color:inherit;cursor:pointer;background:#101c254a;border:1px solid #fff6da63;border-radius:30px;padding:9px 17px;backdrop-filter:blur(10px)}
+button:hover,button.on,#play{color:#28251f;background:#f9e9c9}
+#stage{font:23px 'Songti SC',serif;letter-spacing:4px}#timer{margin-left:auto;font:14px monospace}
+input{width:100%;margin:0;cursor:ew-resize;accent-color:#ffedbb;height:14px}
+dialog{color:#f9ebd0;background:#162424ed;border:1px solid #cbb385;max-width:min(440px,90vw);padding:26px;line-height:2;border-radius:10px}dialog::backdrop{background:#0005}a{color:#ffe3a2}
+#old{position:fixed;inset:0;pointer-events:none;width:100%;height:100%;clip-path:inset(0 calc(100% - var(--cut,50%)) 0 0)}
+#cut{position:fixed;left:var(--cut,50%);top:0;bottom:0;width:2px;background:#ffedc0;pointer-events:none}
+#drag{position:absolute;top:50%;border:1px solid #ffedc0;transform:translate(-50%,-50%);background:#142325ba;border-radius:50%;width:46px;height:46px;cursor:ew-resize;touch-action:none;user-select:none}
+aside{position:fixed;top:92px;right:4vw}button{white-space:nowrap}@media(max-width:650px){aside{top:139px}footer small{display:none}header{gap:10px;flex-wrap:wrap}header nav{margin:0}button{padding:8px 10px;font-size:12px}h1{font-size:24px}#stage{font-size:17px}small{letter-spacing:1px}}
+</style>
+<div id="loading" style="position:fixed;inset:0;display:grid;place-items:center;font:23px serif;letter-spacing:6px">正在载入长春园</div><canvas></canvas><canvas id="old" hidden></canvas><div id="cut" hidden><button id="drag" aria-label="拖动分界线" style="padding:0">◀　▶</button></div><header><b>長春<br>園記</b><div><h1>圆明园 · 重生</h1><small>远瀛观与大水法　 /　雨后</small></div><nav><a class="variant" href="classic.html">查看原版</a><button id="compare">古今对照</button><button id="orbit">自由视角</button><button id="info">复原依据</button><button id="full">全屏</button></nav></header>
+<aside hidden><nav><button>中轴</button><button>鸟瞰</button><button>池边</button><button>殿前</button></nav></aside><footer><nav><span id="stage">遗址</span><span id="timer"></span></nav>
+<input type="range" min="0" max="20" step=".01" value="0" aria-label="重建进度">
+<nav><button id="play">▶ 开始重建</button><button id="before">遗址</button><button id="after">盛景</button><button id="mute">声音开</button><small style="margin-left:auto">艺术复原</small></nav></footer>
+<dialog><h1>水法再鸣</h1><p>远瀛观立于高台，向南俯瞰大水法。沿中轴线向前，七级水帘落入池中，两座十三层喷水塔分列左右。留意池里围向鹿的十只猎犬。</p>
+<p>形制参考<a target="_blank" rel="noopener" href="https://visualizingcultures.mit.edu/garden_perfect_brightness_02/ymy2_essay.pdf#page=27">西洋楼铜版画第十四、十五图</a>。本景综合清代图像与文字重构。遗存分布、尺寸、材质、雕饰与周边林木均为近似，年代切换为艺术演绎。</p>
+<p>拖动时间轴查看重建过程。自由视角下拖动环绕，滚轮缩放，右键平移。古今对照时拖动金色分界线。空格播放，F 切换视角，H 隐藏或显示界面。</p><button onclick="this.parentNode.close()">返回园中</button></dialog>
+<audio preload="auto" src="assets/soundtrack.m4a"></audio><script src="assets/realistic.js" defer></script></html>
