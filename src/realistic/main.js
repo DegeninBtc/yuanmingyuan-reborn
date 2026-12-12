@@ -116,7 +116,7 @@ async function toggle(){
  playing=true;update()
  try{await audio.play()}catch(e){playing=false;update()}
 }
-audio.onended=()=>seek(20)
+audio.onended=()=>{if(playing)seek(20)}
 play.onclick=toggle
 slider.oninput=()=>seek(+slider.value)
 $('#after').onclick=()=>seek(20);$('#before').onclick=()=>seek(0)
